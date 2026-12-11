@@ -6,6 +6,10 @@ lang: en
 timezone: UTC
 
 socials:
+  - name: Substack
+    url: https://substack.com/@drawanowl
+    title: Angelo Varlotta on Substack
+    color: "#FF6D00"
   - name: LinkedIn
     url: https://www.linkedin.com/in/varlotta/
     title: Angelo Varlotta on LinkedIn
@@ -16,10 +20,7 @@ socials:
     title: Angelo Varlotta on GitHub
     color: "#24292f"
     dark_color: "#e6edf3"
-  - name: Substack
-    url: https://substack.com/@drawanowl
-    title: Angelo Varlotta on Substack
-    color: "#FF6D00"
+ 
 
 # Colors for headings, picked deterministically from the heading text.
 title_colors:
