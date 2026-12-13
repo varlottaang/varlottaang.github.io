@@ -3,7 +3,7 @@ title: Intelligenza Artificiale, Dati Aziendali e il Nuovo Paesaggio Normativo E
 description: Navigare tra opportunità, sfide operative e l'approccio "Compliant by
   Design" tra piattaforme proprietarie e open-source.
 date: '2025-12-29 10:29:15 +0000'
-image: https://substackcdn.com/image/fetch/$s_!xPd6!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2c624eb0-9ef6-4957-8569-4d1b30886467_1024x608.webp
+image: /assets/images/ai-corporate-data-illustration-it.webp
 source: substack
 ---
 
@@ -17,7 +17,7 @@ Nonostante la relativa facilità di implementazione di tali soluzioni, è fondam
 
 Il Regolamento generale sulla protezione dei dati (GDPR, 2016), in vigore dal 2018, e l’AI Act, approvato dal Parlamento Europeo nel 2024,, forniscono la cornice normativa essenziale su cui basare il design di queste applicazioni. La gestione dell’intelligenza artificiale e dei big data, sebbene apporti innumerevoli vantaggi, necessita di un’attenta conoscenza dei concetti principali evidenziati in entrambi i regolamenti. La sfida manageriale consiste nell’adottare un approccio **“compliant by design”** (AI Compliant by design, Naaia, 2024) per armonizzare lo sviluppo tecnologico con l’obbligo di tutelare la privacy e i dati sensibili, cercando di armonizzare il più possibile le norme dell’AI Act e del GDPR (Falletta et al., 2024).
 
-![](https://substackcdn.com/image/fetch/$s_!xPd6!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2c624eb0-9ef6-4957-8569-4d1b30886467_1024x608.webp)
+![Illustrazione astratta di una rete luminosa blu e rossa](/assets/images/ai-corporate-data-illustration-it.webp)
 
 artificial intelligence, GDPR and AI Act
 
@@ -55,7 +55,7 @@ Similmente a Mixtral, i modelli DeepSeek supportano l’uso gratuito e l’esecu
 
 L’utilizzo di modelli di linguaggio open-source per compiti aziendali specifici è quasi sempre associato all’implementazione della tecnica Retrieval-Augmented Generation (RAG) \[6\]. Questa metodologia è essenziale per istruire un modello pre-addestrato (come Llama 3 o Mixtral) con la base di conoscenza specifica di un’azienda (Knowledge Base), senza dover effettuare un costoso e complesso ciclo di fine-tuning.
 
-![](https://substackcdn.com/image/fetch/$s_!Wpsc!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F27bbc5e8-0fc7-4e5a-99e9-b62f804ba381_1456x683.webp)
+![Diagramma di sequenza RAG con il flusso di acquisizione dei documenti e il flusso di query, recupero e generazione della risposta](/assets/images/rag-pipeline-diagram.png)
 
 Panoramica dei componenti di una pipeline RAG: flussi di acquisizione e query. Source: https://developer.nvidia.com/blog/rag-101-demystifying-retrieval-augmented-generation-pipelines/
 

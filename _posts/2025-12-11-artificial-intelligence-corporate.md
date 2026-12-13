@@ -3,7 +3,7 @@ title: Artificial Intelligence, Corporate Data, and the New European Regulatory 
 description: Navigating Opportunities, Operational Challenges, and the "Compliant
   by Design" Approach between Proprietary and Open-Source Platforms
 date: '2025-12-11 17:01:16 +0000'
-image: https://substackcdn.com/image/fetch/$s_!8gG9!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F57c4b92a-932f-4fc5-aa3b-f396d065fe45_1024x608.png
+image: /assets/images/ai-corporate-data-illustration-en.webp
 source: substack
 ---
 
@@ -13,7 +13,7 @@ In high-tech sectors, the use of artificial intelligence can improve the perform
 
 Despite the relative ease of implementing these solutions, it is essential to consider aspects related to privacy and data usage, both data already present in corporate databases and data provided by users during application interaction. The General Data Protection Regulation (GDPR, 2016), in effect since 2018, and the AI Act, approved by the European Parliament in 2024, provide the essential normative framework upon which the design of these applications must be based. The management of artificial intelligence and big data, although bringing numerous advantages, requires a careful knowledge of the main concepts highlighted in both regulations. The managerial challenge consists of adopting a **“compliant by design”** approach (AI Compliant by design, Naaia, 2024) to harmonize technological development with the obligation to protect privacy and sensitive data, starting from the initial project phases. Companies that invest in transparency and ethical use of artificial intelligence can develop sustainable systems and gain a competitive advantage (Patil et al. 2024).
 
-![](https://substackcdn.com/image/fetch/$s_!8gG9!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F57c4b92a-932f-4fc5-aa3b-f396d065fe45_1024x608.png)
+![Abstract illustration of a glowing blue and red network](/assets/images/ai-corporate-data-illustration-en.webp)
 
 artificial intelligence, gdpr and ai act
 
@@ -41,7 +41,7 @@ The landscape of freely accessible Large Language Models (LLMs) with permissive 
 
 The use of open-source language models for specific business tasks is almost always associated with implementing the Retrieval-Augmented Generation (RAG) technique. This methodology is essential for instructing a pre-trained model (such as Llama 3 or Mixtral) with a company’s specific knowledge base, without having to perform a costly and complex fine-tuning cycle.
 
-![](https://substackcdn.com/image/fetch/$s_!pRVa!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F00d7cb47-4e1b-497d-ba9d-95e91c47bdd3_2048x960.png)
+![RAG sequence diagram showing the document ingestion flow and the user query, retrieval and response flow](/assets/images/rag-pipeline-diagram.png)
 
 Overview of RAG pipeline components: ingest and query flows. Source:https://developer.nvidia.com/blog/rag-101-demystifying-retrieval-augmented-generation-pipelines/
 
